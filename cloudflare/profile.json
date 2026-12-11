@@ -1,0 +1,13 @@
+{
+  "files": [
+    "index.html",
+    "app.js",
+    "prompts.json",
+    "style.css",
+    "sw.js",
+    "manifest.webmanifest",
+    "assets"
+  ],
+  "title": "Tapety-Studio",
+  "domain": "tapety-studio.zetmar.com.pl"
+}
